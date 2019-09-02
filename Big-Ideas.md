@@ -22,6 +22,17 @@ This page describes the Big Ideas that went behind the design of the system. If 
 ## Spells, Magic Items
 * Ahh... read the section. I'll put stuff here later. I've got ideas but don't feel like distilling them right now.
 
+### Elements of Magic
+* Fire: Spells that do [Fire] damage, courage-type buffs, illusions and most enchantments
+* Earth: Spells that do [Electricity] or [Physical] damage or non-damaging [Negative] effects, protective spells, and undead-y spells
+* Metal: Spells that do [Force] damage, interact with other planes, [Teleport], telekinesis, [Etherealness], [Invisibility]
+* Water: Spells that do [Cold], [Positive], or [Negative] damage, some [Positive] effects, divination, and discourage-type debuffs
+* Wood: Spells that do [Acid] damage, [Fear] effects, most debuffs, sneaksy/shadowy spells, aggressively nature-y spells
+
+#### What about nature-y spells that fall into one of the other categories? Like "Find Landmark?"
+A: Use your best judgment. If its effect belongs to another element, but the spell is restricted to the natural world, use the effect's element. If the spell would not make sense out of a natural setting, guess and see if anyone complains in CR.
+
 ## Terms
 * If only used once or only by one ability, it does not go here.
 * If used a lot, it probably goes here.
+* Anything here should be surrounded in square braces ([]), and should be formatted like that everywhere it appears
